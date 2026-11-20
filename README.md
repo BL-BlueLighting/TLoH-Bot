@@ -81,18 +81,11 @@ pip install -r ./scripts/install/requirements.txt
 
 ## 这个 bot 怎么链接到 QQ？
 
-### NapCat (现已不推荐，原因见最后)
+### NapCatQQ / SnowLuma
+NapCatQQ 已经删库，SnowLuma 已转 Private.
 
-先安装NapCat并登录Bot的QQ账号 https://github.com/NapNeko/NapCatQQ.
-
-随后在“网络配置” --> 新建 --> Websocket客户端 中填写名称，URL和token
-
-![Napcat1](./README.NAPCAT.1.png)
-![Napcat2](./README.NAPCAT.2.png)
-
-*近期由于 NapCat 的 QQ 风控日趋严重，已不推荐作为连接方法。现更推荐 Snowluma 项目，详情搜索其 GitHub 仓库。*
-
-
+本项目仍会继续开发，即将带来新的解决方案。
+See you next time.
 
 ## 使用教程？
 在 Bot 上线之后，用 ^help。
